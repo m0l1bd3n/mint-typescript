@@ -1,0 +1,46 @@
+{
+  "name": "boilerplate",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^22.13.0 || >=24"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run build:server && npm run build:client && npm run build:browser",
+    "build:server": "tsc -p configs/tsconfig.server.json",
+    "build:client": "tsc -p configs/tsconfig.client.json",
+    "build:browser": "npm run typecheck:browser && npm run typecheck:node && vite build",
+    "watch:server": "npm run build:server -- --watch",
+    "watch:client": "npm run build:client -- --watch",
+    "typecheck": "npm run typecheck:server && npm run typecheck:client && npm run typecheck:browser && npm run typecheck:node",
+    "typecheck:server": "npm run build:server -- --noEmit",
+    "typecheck:client": "npm run build:client -- --noEmit",
+    "typecheck:browser": "vue-tsc -p configs/tsconfig.browser.json",
+    "typecheck:node": "tsc -p configs/tsconfig.node.json",
+    "check": "npm run typecheck && npm run lint && npm run format:check",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "eslint . --max-warnings 0"
+  },
+  "devDependencies": {
+    "@mint-sdk/types-client": "^1.1.1",
+    "@mint-sdk/types-natives": "^1.1.1",
+    "@mint-sdk/types-server": "^1.1.1",
+    "@mint-sdk/types-shared": "^1.1.1",
+    "@types/node": "^22.20.7",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "@vue/eslint-config-typescript": "^14.9.0",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "eslint-plugin-vue": "^10.13.0",
+    "prettier": "^3.10.2",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.1",
+    "vue-eslint-parser": "^10.5.1",
+    "vue-tsc": "^3.4.1"
+  },
+  "dependencies": {
+    "vue": "^3.5.47"
+  }
+}

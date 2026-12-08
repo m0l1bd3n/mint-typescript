@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "strict": true,
+    "noUncheckedSideEffectImports": true,
+    "verbatimModuleSyntax": true,
+    "paths": {
+      "@shared": ["../sources/shared/index.d.ts"]
+    }
+  }
+}

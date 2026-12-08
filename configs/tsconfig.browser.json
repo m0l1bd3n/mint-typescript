@@ -1,0 +1,17 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "types": ["vite/client"],
+    "noEmit": true,
+    "isolatedModules": true,
+    "paths": {
+      "@/*": ["../sources/browser/*"],
+      "@shared": ["../sources/shared/index.d.ts"]
+    }
+  },
+  "files": ["../sources/browser/main.ts"],
+  "include": ["../sources/browser/**/*.ts", "../sources/browser/**/*.vue"]
+}

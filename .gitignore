@@ -1,0 +1,20 @@
+# Dependencies, build output, and tool caches
+node_modules/
+/dist/
+/coverage/
+/.cache/
+/.eslintcache
+*.tsbuildinfo
+
+# Local environment and logs
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.log
+
+# Local editor and OS files
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db

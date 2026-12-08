@@ -1,0 +1,13 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "lib": ["ES2022"],
+    "types": ["@mint-sdk/types-server", "@mint-sdk/types-shared"],
+    "rootDir": "../sources/server",
+    "outDir": "../dist/server",
+    "noEmitOnError": true
+  },
+  "include": ["../sources/server/**/*.ts"]
+}

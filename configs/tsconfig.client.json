@@ -1,0 +1,17 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "lib": ["ES2022"],
+    "types": [
+      "@mint-sdk/types-client",
+      "@mint-sdk/types-natives",
+      "@mint-sdk/types-shared"
+    ],
+    "rootDir": "../sources/client",
+    "outDir": "../dist/client",
+    "noEmitOnError": true
+  },
+  "include": ["../sources/client/**/*.ts"]
+}
